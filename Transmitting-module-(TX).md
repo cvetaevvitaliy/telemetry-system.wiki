@@ -10,11 +10,11 @@ This is a module that includes separate PCB modules for scalability:
 
 #### Block diagram
 
-![](https://github.com/cvetaevvitaliy/telemetry-system/blob/main/doc/pic/Telemetry-module-RX.png)
+![](https://github.com/cvetaevvitaliy/telemetry-system/blob/master/doc/pic/Telemetry-module-RX.png)
 
-[Download schematic MCU module](https://github.com/cvetaevvitaliy/telemetry-system/blob/main/doc/HW/Ground_station_RX.pdf) <br>
-[Download schematic Servo module](https://github.com/cvetaevvitaliy/telemetry-system/blob/main/doc/HW/Telemetry_module_TX_SERVO.pdf) <br>
-[Download schematic Power module](https://github.com/cvetaevvitaliy/telemetry-system/blob/main/doc/HW/Telemetry_module_TX_Power.pdf) <br>
+[Download schematic MCU module](https://github.com/cvetaevvitaliy/telemetry-system/blob/master/doc/HW/Ground_station_RX.pdf) <br>
+[Download schematic Servo module](https://github.com/cvetaevvitaliy/telemetry-system/blob/master/doc/HW/Telemetry_module_TX_SERVO.pdf) <br>
+[Download schematic Power module](https://github.com/cvetaevvitaliy/telemetry-system/blob/master/doc/HW/Telemetry_module_TX_Power.pdf) <br>
 
 <br>
 <br>
