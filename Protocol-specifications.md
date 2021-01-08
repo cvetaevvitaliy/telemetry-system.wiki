@@ -24,7 +24,7 @@ Where:
 2. Type 1 byte - message type, see [this table](https://github.com/cvetaevvitaliy/telemetry-system/wiki/Protocol-specifications#message-types-table) for details
 3. Message ID 1 byte - specify message id, see [this table](https://github.com/cvetaevvitaliy/telemetry-system/wiki/Protocol-specifications#message-id-table) for details
 4. Payload len 1 byte - payload len
-5. Payload - the payload message (max 58 byte)* <br>
+5. Payload - the payload message (max 59 byte)* <br>
 6. CRC 1 byte - `crc 8` it should be calculated as shown in the picture
 
 *`* FiFo SX1276 buffer size is 64 bytes to minimize latency, limit for size of payload (59 bytes), this size limit may be removed, after latency test`*
